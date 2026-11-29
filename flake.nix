@@ -91,7 +91,10 @@
                 pythonPackages.sphinx-rtd-theme
                 pythonPackages.sphinxcontrib-mermaid
                 pythonPackages.west
+                pythonPackages.jsonschema
                 codechecker
+                # for firware provisioning and management
+                pythonPackages.pylink-square
                 # raiz
                 raiz.packages.${system}.raiz
             ];
