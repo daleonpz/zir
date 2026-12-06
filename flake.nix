@@ -110,7 +110,6 @@
                 wget
                 curl
                 pythonEnv
-#                 python
                 xz
                 file
                 gnumake
@@ -120,54 +119,14 @@
                 which # used in zephyr sdk setup.sh
                 cacert # used in zephyr sdk
                 gcovr
-#                 pythonPackages.pip
-#                 pythonPackages.setuptools
-#                 pythonPackages.wheel
-#                 pythonPackages.tkinter
-#                 pythonPackages.pyelftools
-#                 # mcuboot
-#                 pythonPackages.click
-#                 pythonPackages.cryptography
-#                 pythonPackages.intelhex
-#                 pythonPackages.cbor2
-#                 pythonPackages.pyyaml
-#                 pythonPackages.pytest
                 # dev tools
                 git
                 openssh
                 tree
                 pre-commit
-#                 # cmake tools
-#                 pythonPackages.lizard
-#                 # hardware tools
-#                 pythonPackages.pyserial
-#                 pythonPackages.numpy
-#                 pythonPackages.matplotlib
-#                 pythonPackages.pandas
-#                 pythonPackages.scipy
-#                 # for pytest
-#                 pythonPackages.natsort
-#                 pythonPackages.junitparser
-#                 pythonPackages.ply
-#                 pythonPackages.anytree
-#                 pythonPackages.pykwalify
-#                 pythonPackages.psutil
-#                 pythonPackages.tabulate
                 go
-                # zephyr
-#                 pythonPackages.sphinx
-#                 pythonPackages.sphinx-rtd-theme
-#                 pythonPackages.sphinxcontrib-mermaid
-#                 pythonPackages.west
-#                 pythonPackages.jsonschema
                 codechecker-isolated
-#                 codechecker
-                # for firware provisioning and management
-#                 pythonPackages.pylink-square
-                # for acceptance testing
-#                 pythonPackages.robotframework
                 strictdoc
-#                 robotframework-jsonlibrary
 
             ];
 
